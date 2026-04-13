@@ -44,7 +44,7 @@ jobs:
       run: sudo dpkg-deb --build ${{ github.workspace }}/my-doxygen-package/
 
     - name: Upload package as release artifact
-      uses: actions/upload-artifact@v2
+      uses: actions/upload-artifact@v7
       with:
         name: my-doxygen-package_1.0_all.deb
         path: ${{ github.workspace }}/my-doxygen-package/my-doxygen-package_1.0_all.deb
